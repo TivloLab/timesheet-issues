@@ -1,0 +1,37 @@
+name: Report a bug
+description: Something in Timesheet by TivloLab does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Do not post passwords, feed keys, people's time entries or your customers' details.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options: [Calendar, Timesheet, Report, Team, Plan, Ticket panel, Log time pop-up, Dashboard gadget, Settings, Feed or export, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: "1. Open …\n2. Click …\n3. See …"
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and operating system
+      placeholder: Chrome 131 on macOS 15
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot (optional)
+      description: Hide names and anything private before attaching.

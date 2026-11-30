@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private help or licences
+    url: https://tivlolab.com/timesheet/support/
+    about: For anything about your site's data, licences or billing, email us instead of opening a public issue.
+  - name: A security problem
+    url: https://github.com/TivloLab/timesheet-issues/blob/main/SECURITY.md
+    about: Never report security problems in public. Email inquiry@tivlolab.com with "Security" in the subject.

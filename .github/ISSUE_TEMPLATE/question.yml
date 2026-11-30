@@ -1,0 +1,15 @@
+name: Ask a question
+description: A question about using Timesheet by TivloLab.
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried or read so far?
+      description: The user guide is at https://tivlolab.com/timesheet/
